@@ -1,0 +1,170 @@
+osm_id,osm_type,asset_type,name,voltage,operator,substation_type,lon,lat,elevation_m,river_dist_km,canal_dist_km,susceptibility_index,susceptibility_tier,mc_higher_freq_pct,stable_higher_80,s1_flooded_2024_07_23
+1467699568,way,substation,Anaval,66000,Untagged,distribution,73.258552,20.833921,63.65,0.54,1.49,2.95,Moderate Susceptibility,0.0,False,False
+1467699562,way,substation,Vaheval,66000,Untagged,distribution,73.301654,20.863932,64.48,1.49,1.14,2.95,Moderate Susceptibility,0.0,False,False
+1467615863,way,substation,Bamaniya,66000,Untagged,distribution,73.182099,20.935866,44.0,1.17,0.2,3.35,Moderate Susceptibility,0.0,False,False
+1467615867,way,substation,Gopla,66000,Untagged,distribution,73.109486,20.944253,34.19,4.5,1.25,2.75,Moderate Susceptibility,0.0,False,False
+1467615859,way,substation,Tarbhon,66000,Untagged,distribution,73.06265,21.008768,26.58,1.4,3.64,3.6,Moderate Susceptibility,0.0,False,False
+160508018,way,substation,Mahuva,66000,Untagged,distribution,73.130649,21.031266,33.56,1.2,2.26,3.45,Moderate Susceptibility,0.0,False,False
+1465626856,way,substation,Sarbhon,66000,Untagged,distribution,73.088293,21.064959,28.5,1.08,0.3,3.75,Higher Susceptibility,48.2,False,False
+1467614190,way,substation,Manekpur,66000,Untagged,distribution,73.228223,21.09309,43.39,1.78,2.24,2.5,Lower Susceptibility,0.0,False,False
+1468900450,way,substation,Afva,66000,Untagged,distribution,73.150543,21.1073,27.59,1.41,5.49,3.25,Moderate Susceptibility,0.0,False,False
+146235302,way,substation,Bardoli,66000,Untagged,distribution,73.102274,21.115202,35.52,0.51,0.32,3.25,Moderate Susceptibility,0.0,False,False
+1468594504,way,substation,Roongta,66000,Untagged,distribution,72.957743,21.075314,12.4,0.36,3.64,4.15,Higher Susceptibility,100.0,True,False
+1467608889,way,substation,Bhatia,66000,Untagged,distribution,72.925216,21.087871,16.39,0.28,3.55,3.8,Higher Susceptibility,84.0,True,False
+1468594510,way,substation,GPPL,66000,Untagged,distribution,72.973486,21.090126,20.57,0.91,1.99,3.35,Moderate Susceptibility,0.0,False,False
+146235265,way,substation,Palsana,66000,Untagged,distribution,73.000846,21.092702,20.7,0.22,0.7,4.0,Higher Susceptibility,100.0,True,False
+1468594505,way,substation,Spactrum,66000,Untagged,distribution,72.973276,21.095431,16.45,0.32,2.25,3.8,Higher Susceptibility,84.0,True,False
+1468594509,way,substation,GETP,66000,Untagged,distribution,72.969497,21.096443,16.36,0.51,2.64,3.25,Moderate Susceptibility,0.0,False,False
+331386639,way,substation,Erthan,66000,Untagged,distribution,72.957393,21.112428,18.65,0.91,3.77,3.25,Moderate Susceptibility,0.0,False,False
+299132413,way,substation,Dastan,400000;220000,Untagged,transmission,73.027807,21.148112,23.91,2.31,1.97,3.4,Moderate Susceptibility,0.0,False,False
+1467603776,way,substation,Tantithaiya,66000,Untagged,distribution,72.979198,21.153015,21.54,2.92,0.8,3.2,Moderate Susceptibility,0.0,False,False
+225337538,way,substation,Madhi Railway,66000,Untagged,traction,73.240042,21.145951,44.83,0.4,0.67,3.5,Moderate Susceptibility,0.0,False,False
+299132418,way,substation,Kejrival,66000,Untagged,industrial,73.035548,21.144721,24.65,1.62,2.64,3.15,Moderate Susceptibility,0.0,False,False
+1468782487,way,substation,Madhi,66000,Untagged,distribution,73.277356,21.167432,54.07,1.8,1.48,2.7,Lower Susceptibility,0.0,False,False
+141414131,way,substation,Mota,220000;66000,Untagged,transmission,73.069511,21.18698,31.68,0.51,0.3,3.35,Moderate Susceptibility,0.0,False,False
+158020701,way,substation,Kadod,66000,Untagged,distribution,73.226301,21.214021,36.21,1.03,1.61,3.15,Moderate Susceptibility,0.0,False,False
+1468782482,way,substation,Kadod-B,66000,Untagged,distribution,73.232669,21.219282,39.93,0.92,1.7,2.8,Moderate Susceptibility,0.0,False,False
+1465725389,way,substation,Kamlapor,66000,Untagged,distribution,73.185604,21.228761,29.93,0.41,2.18,3.6,Moderate Susceptibility,0.0,False,False
+146811515,way,substation,Shampura,66000,Untagged,distribution,73.100652,21.240326,32.73,1.0,0.71,3.25,Moderate Susceptibility,0.0,False,False
+1465725390,way,substation,Godawadi,66000,Untagged,distribution,73.206076,21.249307,40.33,0.32,2.55,3.3,Moderate Susceptibility,0.0,False,False
+141414226,way,substation,Untagged,Untagged,Untagged,Untagged,73.350195,21.231634,51.67,0.3,1.06,2.9,Moderate Susceptibility,0.0,False,False
+616159135,way,substation,Untagged,400000,Untagged,Untagged,73.35624,21.237246,50.87,0.51,1.41,2.95,Moderate Susceptibility,0.0,False,False
+616159134,way,substation,Untagged,Untagged,Untagged,Untagged,73.354853,21.239068,46.89,0.32,1.2,3.2,Moderate Susceptibility,0.0,False,False
+141414236,way,substation,Kakrapar,400000;220000,Untagged,Untagged,73.350877,21.239102,50.89,0.2,0.8,3.0,Moderate Susceptibility,0.0,False,False
+146768296,way,substation,Mandvi,66000,Untagged,distribution,73.309777,21.262957,43.67,0.73,0.36,3.15,Moderate Susceptibility,0.0,False,False
+1465725396,way,substation,Kasal,66000,Untagged,distribution,73.222722,21.285163,46.46,1.06,1.52,2.95,Moderate Susceptibility,0.0,False,False
+1467598961,way,substation,Patna,66000,Untagged,distribution,73.121832,21.285282,26.54,1.2,2.36,3.05,Moderate Susceptibility,0.0,False,False
+146642143,way,substation,Areth,66000,Untagged,distribution,73.138195,21.317696,44.22,1.88,0.4,2.6,Lower Susceptibility,0.0,False,False
+1468782479,way,substation,Umarkadi,66000,Untagged,distribution,73.319604,21.330977,77.6,1.8,4.43,2.3,Lower Susceptibility,0.0,False,False
+1468782478,way,substation,Goddha Pumping Station,66000,Untagged,distribution,73.305352,21.341163,66.47,0.1,3.68,2.5,Lower Susceptibility,0.0,False,False
+1468485534,way,substation,Tadkeshwar,66000,Untagged,distribution,73.080502,21.368085,51.65,0.86,1.71,2.95,Moderate Susceptibility,0.0,False,False
+1465626842,way,substation,Hariyal,66000,Untagged,distribution,73.038927,21.368731,28.81,0.2,0.98,3.45,Moderate Susceptibility,0.0,False,False
+146235253,way,substation,Surat Lignite PP,220000,Untagged,generation,73.109278,21.395174,44.71,0.78,2.48,2.85,Moderate Susceptibility,0.0,False,False
+1530571263,way,substation,Untagged,66000,Untagged,distribution,73.17652,21.40877,59.21,0.3,6.92,2.9,Moderate Susceptibility,0.0,False,False
+331386624,way,substation,Popda,220000;132000;66000,Untagged,transmission,72.908393,21.071034,11.88,0.7,4.47,4.05,Higher Susceptibility,100.0,True,False
+146235141,way,substation,Talangpur Sachin,220000;66000,Untagged,transmission,72.840041,21.075878,9.74,0.78,2.97,3.85,Higher Susceptibility,96.4,True,False
+1468110233,way,substation,Untagged,66000,Untagged,industrial,72.890048,21.078065,12.65,0.41,2.53,4.3,Higher Susceptibility,100.0,True,False
+1468110234,way,substation,Vanz,66000,Untagged,distribution,72.890773,21.078307,9.89,0.51,2.62,4.05,Higher Susceptibility,100.0,True,False
+1468110232,way,substation,Susm,66000,Untagged,distribution,72.90556,21.080019,14.94,1.35,3.45,4.05,Higher Susceptibility,100.0,True,False
+1468110241,way,substation,Sachin B,66000,Untagged,distribution,72.853427,21.079778,11.73,0.64,1.52,3.95,Higher Susceptibility,100.0,True,False
+1468110244,way,substation,Untagged,66000,Untagged,distribution,72.795925,21.10773,4.5,0.42,3.62,4.1,Higher Susceptibility,100.0,True,False
+1468110247,way,substation,Untagged,66000,Untagged,distribution,72.807188,21.10954,3.66,0.1,4.11,4.1,Higher Susceptibility,100.0,True,False
+160385728,way,substation,Untagged,220000,Untagged,Untagged,72.655977,21.109075,6.68,0.2,7.3,4.1,Higher Susceptibility,100.0,True,False
+160385727,way,substation,Untagged,220000,Untagged,Untagged,72.654661,21.109296,6.9,0.28,7.5,4.1,Higher Susceptibility,100.0,True,False
+160385724,way,substation,Untagged,220000,Untagged,Untagged,72.651783,21.110053,7.78,0.51,7.76,3.85,Higher Susceptibility,96.4,True,False
+299132420,way,substation,Jiav,66000,Untagged,distribution,72.829286,21.115317,6.88,0.58,4.53,3.85,Higher Susceptibility,96.4,True,False
+1468110236,way,substation,Diamond Park,66000,Untagged,distribution,72.872759,21.081268,8.27,0.1,0.81,4.0,Higher Susceptibility,100.0,True,False
+1468110235,way,substation,Untagged,Untagged,Untagged,traction,72.873569,21.08379,7.44,0.0,0.73,4.0,Higher Susceptibility,100.0,True,False
+1467608888,way,substation,Sachin,66000,Untagged,distribution,72.858534,21.092483,11.93,0.67,0.85,4.05,Higher Susceptibility,100.0,True,False
+1467608890,way,substation,Sachin C,66000,Untagged,distribution,72.852867,21.093192,10.81,0.2,1.46,4.2,Higher Susceptibility,100.0,True,False
+1451973167,way,substation,Kharavasa,66000,Untagged,distribution,72.903075,21.118289,11.57,1.14,0.71,3.75,Higher Susceptibility,50.8,False,False
+331386636,way,substation,Bhestan TSS,132000,Untagged,traction,72.863122,21.121221,13.38,1.8,2.62,3.6,Moderate Susceptibility,0.0,False,False
+1467603771,way,substation,Eklera,66000,Untagged,distribution,72.870884,21.131603,15.18,0.81,2.92,3.55,Moderate Susceptibility,0.0,False,False
+146235258,way,substation,Vadod,66000,Untagged,distribution,72.843649,21.132655,13.25,1.87,4.77,3.6,Moderate Susceptibility,0.0,False,False
+331386634,way,substation,Untagged,Untagged,Untagged,Untagged,72.859697,21.134994,12.43,0.32,3.92,4.1,Higher Susceptibility,100.0,True,False
+623093629,way,substation,Eklera,66000,Untagged,industrial,72.856136,21.135532,13.88,0.54,4.25,3.55,Moderate Susceptibility,0.0,False,False
+160385730,way,substation,Bhander,220000,Untagged,transmission,72.655411,21.113626,8.1,0.45,7.28,4.1,Higher Susceptibility,100.0,True,False
+255542095,way,substation,Hazira,400000;220000,Untagged,transmission,72.632764,21.117166,6.37,0.76,7.75,3.85,Higher Susceptibility,96.4,True,False
+331294985,way,substation,Untagged,Untagged,Untagged,Untagged,72.63864,21.11917,5.88,0.61,7.29,3.85,Higher Susceptibility,96.4,True,False
+1468110238,way,substation,Vadod,66000,Untagged,distribution,72.826678,21.127579,8.3,1.5,4.49,3.6,Moderate Susceptibility,0.0,False,False
+1467603761,way,substation,Untagged,Untagged,Untagged,Untagged,72.712701,21.128907,3.74,0.5,1.92,3.95,Higher Susceptibility,100.0,True,False
+1468110243,way,substation,Untagged,66000,Untagged,distribution,72.805444,21.131215,6.16,0.1,2.44,3.95,Higher Susceptibility,100.0,True,False
+225299593,way,substation,Untagged,66000,Untagged,industrial,72.733825,21.136808,8.63,0.32,0.63,4.3,Higher Susceptibility,100.0,True,False
+1467603762,way,substation,Untagged,Untagged,Untagged,Untagged,72.760527,21.139346,7.27,0.92,0.42,4.15,Higher Susceptibility,100.0,True,False
+225299599,way,substation,Vesu,66000,Untagged,distribution,72.771931,21.14159,8.7,1.86,0.63,3.8,Higher Susceptibility,79.2,False,False
+1467603774,way,substation,Svnit,66000,GETCO,distribution,72.785729,21.158799,13.59,0.76,0.81,3.75,Higher Susceptibility,50.8,False,False
+146235171,way,substation,Bhestan - Pandeara A,132000;66000,Untagged,transmission,72.848237,21.139279,12.58,1.3,4.52,3.85,Higher Susceptibility,96.4,True,False
+1465579773,way,substation,Delvada,66000,Untagged,distribution,72.889097,21.141312,16.46,1.12,3.4,3.25,Moderate Susceptibility,0.0,False,False
+1467603770,way,substation,Gadodara,66000,Untagged,distribution,72.870048,21.169718,17.36,1.39,2.24,3.55,Moderate Susceptibility,0.0,False,False
+1467603769,way,substation,Untagged,Untagged,Untagged,Untagged,72.878653,21.173341,15.23,1.3,2.39,3.55,Moderate Susceptibility,0.0,False,False
+1467603772,way,substation,Udhna,66000,Untagged,distribution,72.845485,21.174009,9.51,0.0,0.89,4.1,Higher Susceptibility,100.0,True,False
+1487217326,way,substation,Untagged,Untagged,Untagged,Untagged,72.90798,21.177315,17.9,1.48,3.58,3.55,Moderate Susceptibility,0.0,False,False
+1487217325,way,substation,Untagged,Untagged,Untagged,Untagged,72.908144,21.177612,17.9,1.48,3.58,3.55,Moderate Susceptibility,0.0,False,False
+1487223991,way,substation,Untagged,Untagged,Untagged,Untagged,72.912583,21.186472,16.74,0.42,2.83,3.6,Moderate Susceptibility,0.0,False,False
+1468428474,way,substation,Ring Road,66000,Torrent Power,distribution,72.838303,21.185701,15.29,0.32,0.54,3.8,Higher Susceptibility,87.2,True,False
+331386640,way,substation,Untagged,Untagged,Untagged,Untagged,72.854595,21.190181,11.27,0.0,0.45,4.2,Higher Susceptibility,100.0,True,False
+146235159,way,substation,Bhatar,220000,Untagged,Untagged,72.817423,21.159506,10.33,0.28,1.22,4.0,Higher Susceptibility,100.0,True,False
+331386635,way,substation,Untagged,66000,Untagged,industrial,72.731836,21.161181,8.71,0.71,3.0,3.85,Higher Susceptibility,96.4,True,False
+255542092,way,substation,Untagged,Untagged,Untagged,Untagged,72.656241,21.162363,6.04,0.61,2.2,3.65,Moderate Susceptibility,4.6,False,False
+146235271,way,substation,Untagged,Untagged,Untagged,Untagged,72.708873,21.164219,6.62,0.22,2.15,3.9,Higher Susceptibility,99.0,True,False
+255542091,way,substation,Untagged,220000,Untagged,Untagged,72.655016,21.164544,6.15,0.71,2.12,3.65,Moderate Susceptibility,4.6,False,False
+146235274,way,substation,Untagged,Untagged,Untagged,Untagged,72.710758,21.166449,9.47,0.14,1.99,4.0,Higher Susceptibility,100.0,True,False
+146235259,way,substation,GSEG I,220000,Untagged,generation,72.662855,21.166001,7.41,0.32,1.48,4.0,Higher Susceptibility,100.0,True,False
+146235273,way,substation,Untagged,220000,Untagged,Untagged,72.669433,21.173756,7.46,0.32,0.5,4.1,Higher Susceptibility,100.0,True,False
+1467603768,way,substation,Khatodra,66000,Torrent Power,distribution,72.830599,21.175917,10.47,0.5,0.1,4.05,Higher Susceptibility,100.0,True,False
+799237877,way,substation,Untagged,Untagged,Untagged,Untagged,72.693015,21.175226,5.92,0.42,0.6,3.8,Higher Susceptibility,72.4,False,False
+146235255,way,substation,Kawas CCPP,220000,Untagged,generation,72.687432,21.17696,7.18,0.5,0.4,3.95,Higher Susceptibility,100.0,True,False
+299132416,way,substation,Untagged,66000,Untagged,distribution,72.654068,21.177323,4.76,0.6,1.6,3.75,Higher Susceptibility,50.6,False,False
+1468428475,way,substation,Kailash Nagar,66000,Torrent Power,distribution,72.819486,21.185356,11.33,0.92,1.33,3.75,Higher Susceptibility,50.6,False,False
+146235140,way,substation,Ichhapor,220000,Untagged,Untagged,72.725769,21.188414,7.99,0.78,0.14,4.05,Higher Susceptibility,100.0,True,False
+1467598957,way,substation,Untagged,Untagged,Untagged,Untagged,72.780555,21.198144,11.34,1.72,0.86,3.6,Moderate Susceptibility,0.0,False,False
+1467598958,way,substation,Untagged,Untagged,Untagged,Untagged,72.774926,21.201868,10.42,2.41,0.2,3.8,Higher Susceptibility,80.2,True,False
+1467598956,way,substation,Untagged,Untagged,Untagged,Untagged,72.802262,21.209809,13.44,0.54,2.57,3.65,Moderate Susceptibility,4.6,False,False
+1467598954,way,substation,Untagged,Untagged,Untagged,Untagged,72.813205,21.21789,12.04,0.57,3.65,3.35,Moderate Susceptibility,0.0,False,False
+299132414,way,substation,Untagged,66000,Untagged,industrial,72.693022,21.21858,8.02,0.41,3.89,3.6,Moderate Susceptibility,3.0,False,False
+1467603763,way,substation,Untagged,Untagged,Untagged,Untagged,72.733361,21.221007,5.7,0.22,2.73,3.75,Moderate Susceptibility,51.8,False,False
+225299565,way,substation,Torrent Power Puna,220000,Untagged,transmission,72.865023,21.196168,13.56,0.72,0.36,3.95,Higher Susceptibility,100.0,True,False
+1468594503,way,substation,Untagged,Untagged,Untagged,transmission,72.867095,21.196552,13.0,0.81,0.28,3.95,Higher Susceptibility,100.0,True,False
+146681382,way,substation,E Station Torrent Power,66000,Untagged,distribution,72.859835,21.205461,14.33,0.2,1.48,4.0,Higher Susceptibility,100.0,True,False
+1467603767,way,substation,Vastadevdi,66000,Torrent Power,distribution,72.834205,21.211728,18.04,1.43,3.35,3.35,Moderate Susceptibility,0.0,False,False
+1467598959,way,substation,Untagged,Untagged,Untagged,Untagged,72.844228,21.21536,17.94,1.22,3.36,3.35,Moderate Susceptibility,0.0,False,False
+146235360,way,substation,Tapi,66000,Untagged,distribution,72.868878,21.217637,16.98,0.4,2.24,3.6,Moderate Susceptibility,0.0,False,False
+147084399,way,substation,Katargam GIDC,66000,Untagged,distribution,72.845179,21.223889,21.89,0.57,4.05,3.35,Moderate Susceptibility,0.0,False,False
+146681381,way,substation,Untagged,66000,Untagged,Untagged,72.870933,21.230258,17.87,0.41,3.33,3.3,Moderate Susceptibility,0.0,False,False
+146681383,way,substation,Untagged,220000,Untagged,Untagged,72.872494,21.231259,19.28,0.5,3.36,3.35,Moderate Susceptibility,0.0,False,False
+331386637,way,substation,Untagged,220000,Untagged,Untagged,72.869239,21.231509,17.59,0.58,3.52,3.35,Moderate Susceptibility,0.0,False,False
+1465579786,way,substation,Untagged,66000,Untagged,Untagged,72.991285,21.155263,22.79,3.62,0.51,2.95,Moderate Susceptibility,0.0,False,False
+1465579774,way,substation,Niyol,66000,Untagged,distribution,72.927459,21.154574,19.96,0.51,3.93,3.55,Moderate Susceptibility,0.0,False,False
+1465608830,way,substation,Garden,220000;66000,Untagged,industrial,72.987382,21.167737,23.84,2.56,1.72,3.4,Moderate Susceptibility,0.0,False,False
+147084398,way,substation,Garden Varelli,66000,Untagged,industrial,72.947406,21.173816,24.68,0.71,3.54,3.25,Moderate Susceptibility,0.0,False,False
+146235263,way,substation,Kadodara,66000,Untagged,distribution,72.95783,21.175298,17.89,0.1,3.35,3.5,Moderate Susceptibility,0.0,False,False
+1465626859,way,substation,Parab,66000,Untagged,distribution,73.003122,21.180703,21.57,1.98,2.28,3.1,Moderate Susceptibility,0.0,False,False
+1487223990,way,substation,Untagged,Untagged,Untagged,Untagged,72.912603,21.18663,16.74,0.42,2.83,3.6,Moderate Susceptibility,0.0,False,False
+146235150,way,substation,Vav,400000;220000;66000,Untagged,transmission,72.970436,21.23029,23.72,2.91,2.1,3.1,Moderate Susceptibility,0.0,False,False
+141422587,way,substation,Laskana,66000,Untagged,distribution,72.929235,21.251311,21.36,1.78,3.83,3.1,Moderate Susceptibility,0.0,False,False
+146981554,way,substation,Untagged,Untagged,Untagged,Untagged,72.97312,21.282453,16.62,0.57,4.98,3.05,Moderate Susceptibility,0.0,False,False
+146981544,way,substation,Velanja,66000,Untagged,distribution,72.9117,21.306221,18.71,0.81,1.58,3.45,Moderate Susceptibility,0.0,False,False
+1467598963,way,substation,Ghala Karjan,66000,Untagged,distribution,73.01541,21.316341,25.19,1.17,4.52,3.35,Moderate Susceptibility,0.0,False,False
+146381690,way,substation,Sugen,400000;220000,Untagged,generation,72.986519,21.342079,28.49,0.3,1.26,3.7,Moderate Susceptibility,15.8,False,False
+1468782463,way,substation,Untagged,66000,Untagged,industrial,72.994911,21.347992,30.41,0.5,1.02,3.15,Moderate Susceptibility,0.0,False,False
+1468990368,way,substation,Pipodara,66000,Untagged,distribution,72.955474,21.355537,26.13,0.6,1.5,3.15,Moderate Susceptibility,0.0,False,False
+1467598960,way,substation,Pipodara,66000,Untagged,distribution,72.956044,21.356627,27.02,0.51,1.53,3.45,Moderate Susceptibility,0.0,False,False
+141414237,way,substation,Karanj-2,66000,Untagged,distribution,73.002187,21.367353,34.41,0.78,0.71,3.05,Moderate Susceptibility,0.0,False,False
+141414257,way,substation,Kim,220000;66000,Untagged,transmission,72.978482,21.373791,23.91,0.89,2.15,3.15,Moderate Susceptibility,0.0,False,False
+146235267,way,substation,Palod,66000,Untagged,distribution,72.965907,21.386045,18.38,1.0,3.92,2.85,Moderate Susceptibility,0.0,False,False
+1467598962,way,substation,Mota Borsra,66000,Untagged,distribution,72.944233,21.393841,19.63,0.41,4.26,3.4,Moderate Susceptibility,0.0,False,False
+1467603765,way,substation,Untagged,Untagged,Untagged,Untagged,72.899094,21.235599,18.95,0.36,2.47,3.3,Moderate Susceptibility,0.0,False,False
+1467603766,way,substation,Untagged,Untagged,Untagged,Untagged,72.890977,21.250047,16.39,0.78,2.4,3.35,Moderate Susceptibility,0.0,False,False
+1467598953,way,substation,Untagged,Untagged,Untagged,Untagged,72.851502,21.255117,15.8,1.63,2.5,3.1,Moderate Susceptibility,0.0,False,False
+1487729820,way,substation,Untagged,Untagged,Untagged,Untagged,72.879858,21.2905,16.8,1.53,1.25,3.05,Moderate Susceptibility,0.0,False,False
+1487729821,way,substation,Untagged,Untagged,Untagged,Untagged,72.879876,21.290682,16.8,1.53,1.25,3.05,Moderate Susceptibility,0.0,False,False
+1468428492,way,substation,Gothasn TSS,220000,Untagged,traction,72.883462,21.297178,18.78,0.9,2.15,3.05,Moderate Susceptibility,0.0,False,False
+1468594494,way,substation,Siwan,66000,Untagged,distribution,72.879111,21.346818,18.96,0.81,2.14,3.35,Moderate Susceptibility,0.0,False,False
+1468974200,way,substation,Vadoli,66000,Untagged,distribution,72.835359,21.434074,10.1,0.72,7.69,3.45,Moderate Susceptibility,0.0,False,False
+299132415,way,substation,Untagged,Untagged,Untagged,Untagged,72.687634,21.224376,9.18,0.5,3.94,3.65,Moderate Susceptibility,4.6,False,False
+146235286,way,substation,Torrent Power Substation Ved,220000,Untagged,transmission,72.802986,21.233747,17.27,0.2,2.33,3.3,Moderate Susceptibility,0.0,False,False
+1467598955,way,substation,Untagged,66000,Untagged,distribution,72.804639,21.252196,14.56,0.14,0.82,3.8,Higher Susceptibility,72.4,False,False
+1467603773,way,substation,Saroli,66000,Untagged,distribution,72.777889,21.268225,10.55,2.37,1.0,3.2,Moderate Susceptibility,0.0,False,False
+1467598964,way,substation,Veluk,66000,Untagged,distribution,72.690078,21.292395,6.13,0.14,1.66,4.0,Higher Susceptibility,100.0,True,False
+1468428483,way,substation,Olpad,66000,Untagged,distribution,72.754385,21.323459,9.3,0.73,3.26,3.65,Moderate Susceptibility,4.6,False,False
+1467598968,way,substation,Mindhui,66000,Untagged,distribution,72.706223,21.378678,5.56,0.58,1.8,3.55,Moderate Susceptibility,0.0,False,False
+1467598966,way,substation,Mandori,66000,Untagged,distribution,72.74171,21.418203,5.84,0.1,3.86,3.55,Moderate Susceptibility,0.6,False,False
+1468990365,way,substation,Untagged,66000,Untagged,industrial,72.945143,21.394565,19.96,0.36,4.4,3.4,Moderate Susceptibility,0.0,False,False
+146235257,way,substation,Untagged,66000,Untagged,industrial,72.937205,21.447586,20.29,0.22,4.68,3.1,Moderate Susceptibility,0.0,False,False
+1468974198,way,substation,Neutral Glass,66000,Untagged,industrial,72.924323,21.45201,21.11,0.1,4.92,3.4,Moderate Susceptibility,0.0,False,False
+1468974197,way,substation,Kharach,66000,Untagged,distribution,72.94015,21.459698,22.25,0.2,3.27,3.25,Moderate Susceptibility,0.0,False,False
+910042992,way,substation,Kosamba,66000,Untagged,distribution,72.940368,21.460717,21.08,0.22,3.18,3.1,Moderate Susceptibility,0.0,False,False
+1467603778,way,substation,Untagged,Untagged,Untagged,Untagged,72.991151,21.470218,26.64,0.73,0.8,3.35,Moderate Susceptibility,0.0,False,False
+160396859,way,substation,Untagged,Untagged,Untagged,Untagged,73.001996,21.496026,40.75,0.81,1.98,2.75,Moderate Susceptibility,0.0,False,False
+160396855,way,substation,Untagged,Untagged,Untagged,Untagged,73.004,21.522999,38.76,1.1,3.01,2.35,Lower Susceptibility,0.0,False,False
+1469632243,way,substation,Satvan,66000,Untagged,distribution,73.603578,21.44937,233.76,2.53,31.36,1.8,Lower Susceptibility,0.0,False,False
+146636727,way,substation,Zankhvav,66000,Untagged,distribution,73.323505,21.454208,126.34,2.02,15.65,1.8,Lower Susceptibility,0.0,False,False
+1469632248,way,substation,Bardi,66000,Untagged,distribution,73.491266,21.457581,236.03,0.92,24.1,2.05,Lower Susceptibility,0.0,False,False
+225337539,way,substation,Sadadapani,66000,Untagged,distribution,73.452018,21.495229,211.74,1.33,26.0,2.05,Lower Susceptibility,0.0,False,False
+521100594,way,substation,GIPCL Solar,66000,Untagged,distribution,73.131297,21.424622,88.54,1.57,3.86,1.8,Lower Susceptibility,0.0,False,False
+1530571267,way,substation,Untagged,66000,Untagged,industrial,73.116905,21.425863,52.41,1.04,2.43,2.35,Lower Susceptibility,0.0,False,False
+1467608853,way,substation,Vaankal,66000,Untagged,distribution,73.255168,21.436869,90.85,1.34,12.9,2.35,Lower Susceptibility,0.0,False,False
+1468782468,way,substation,Shah,66000,Untagged,distribution,73.135775,21.43745,36.99,0.2,2.97,2.9,Moderate Susceptibility,0.0,False,False
+1468782465,way,substation,Simodra,66000,Untagged,distribution,73.086224,21.439721,33.82,1.3,0.5,2.9,Moderate Susceptibility,0.0,False,False
+146252187,way,substation,Mosali,66000,Untagged,distribution,73.147957,21.456594,40.19,1.48,3.25,2.35,Lower Susceptibility,0.0,False,False
+160396847,way,substation,Kosamba,400000;220000,Untagged,transmission,73.073435,21.519281,37.1,1.9,3.04,2.4,Lower Susceptibility,0.0,False,False
